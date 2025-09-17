@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simeon Tech School Survey</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Simeon Tech School Survey</h1>
+            <p>Thank you for taking the time to help us improve our courses and services. Your feedback is valuable to us.</p>
+        </div>
+
+        <form id="survey-form" name="simeon-tech-survey" method="POST" data-netlify="true">
+            <div class="form-group">
+                <label for="name">Full Name <span class="required">*</span></label>
+                <input type="text" id="name" name="name" required placeholder="Enter your full name">
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email Address <span class="required">*</span></label>
+                <input type="email" id="email" name="email" required placeholder="Enter your email address">
+            </div>
+
+            <div class="form-group">
+                <label for="age">Age</label>
+                <input type="number" id="age" name="age" min="1" max="120" placeholder="Enter your age">
+            </div>
+
+            <div class="form-group">
+                <label for="role">Which option best describes your current role?</label>
+                <select id="role" name="role">
+                    <option value="">Select current role</option>
+                    <option value="student">Student</option>
+                    <option value="job">Full Time Job</option>
+                    <option value="learner">Full Time Learner</option>
+                    <option value="preferNoToSay">Prefer not to say</option>
+                    <option value="other">Other</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="favorite-feature">What is your favorite feature of Simeon Tech School?</label>
+                <select id="favorite-feature" name="favorite-feature">
+                    <option value="">Select an option</option>
+                    <option value="challenges">Coding Challenges</option>
+                    <option value="projects">Hands-on Projects</option>
+                    <option value="community">Tech Community</option>
+                    <option value="mentorship">Mentorship Program</option>
+                    <option value="career-support">Career Support</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>How likely are you to recommend Simeon Tech School to a friend? <span class="required">*</span></label>
+                <div class="radio-group">
+                    <div class="radio-item">
+                        <input type="radio" id="definitely" name="recommend" value="definitely" required>
+                        <label for="definitely">Definitely</label>
+                    </div>
+                    <div class="radio-item">
+                        <input type="radio" id="maybe" name="recommend" value="maybe" required>
+                        <label for="maybe">Maybe</label>
+                    </div>
+                    <div class="radio-item">
+                        <input type="radio" id="not-sure" name="recommend" value="not-sure" required>
+                        <label for="not-sure">Not sure</label>
+                    </div>
+                    <div class="radio-item">
+                        <input type="radio" id="not-likely" name="recommend" value="not-likely" required>
+                        <label for="not-likely">Not likely</label>
+                    </div>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>What would you like to see improved at Simeon Tech School? (Check all that apply)</label>
+                <div class="checkbox-group">
+                    <div class="checkbox-item">
+                        <input type="checkbox" id="web-dev" name="improvements" value="web-development">
+                        <label for="web-dev">Web Development Courses</label>
+                    </div>
+                    <div class="checkbox-item">
+                        <input type="checkbox" id="mobile-dev" name="improvements" value="mobile-development">
+                        <label for="mobile-dev">Mobile App Development</label>
+                    </div>
+                    <div class="checkbox-item">
+                        <input type="checkbox" id="data-science" name="improvements" value="data-science">
+                        <label for="data-science">Data Science & Analytics</label>
+                    </div>
+                    <div class="checkbox-item">
+                        <input type="checkbox" id="ai-ml" name="improvements" value="ai-ml">
+                        <label for="ai-ml">AI & Machine Learning</label>
+                    </div>
+                    <div class="checkbox-item">
+                        <input type="checkbox" id="cybersecurity" name="improvements" value="cybersecurity">
+                        <label for="cybersecurity">Cybersecurity</label>
+                    </div>
+                    <div class="checkbox-item">
+                        <input type="checkbox" id="cloud-computing" name="improvements" value="cloud-computing">
+                        <label for="cloud-computing">Cloud Computing</label>
+                    </div>
+                    <div class="checkbox-item">
+                        <input type="checkbox" id="career-services" name="improvements" value="career-services">
+                        <label for="career-services">Career Services</label>
+                    </div>
+                    <div class="checkbox-item">
+                        <input type="checkbox" id="networking" name="improvements" value="networking">
+                        <label for="networking">Student Networking Events</label>
+                    </div>
+                    <div class="checkbox-item">
+                        <input type="checkbox" id="online-resources" name="improvements" value="online-resources">
+                        <label for="online-resources">Online Learning Resources</label>
+                    </div>
+                    <div class="checkbox-item">
+                        <input type="checkbox" id="facilities" name="improvements" value="facilities">
+                        <label for="facilities">Campus Facilities</label>
+                    </div>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="comments">Any comments or suggestions for Simeon Tech School?</label>
+                <textarea id="comments" name="comments" placeholder="Share your thoughts and suggestions here..."></textarea>
+            </div>
+
+            <button type="submit" class="submit-btn">Submit Survey</button>
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
